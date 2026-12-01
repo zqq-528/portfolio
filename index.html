@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>张青青 · AI剪辑师 | 作品集</title>
+<meta name="description" content="张青青，AI剪辑师 / 短视频编导。千川信息流广告、AI创意短剧、品牌种草片作品集。">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- 首屏冷光 -->
+<div class="toplight" aria-hidden="true"></div>
+
+<header class="hero">
+  <div class="hero-inner">
+    <p class="eyebrow">PORTFOLIO / 2026</p>
+    <h1 class="hero-title">张青青</h1>
+    <p class="hero-role">AI剪辑师</p>
+    <p class="hero-desc">
+      短视频编导 · 千川信息流广告 · AI 视觉创作<br>
+      从脚本拆解到成片交付，用画面把卖点讲成人话。
+    </p>
+  </div>
+  <div class="scroll-hint" aria-hidden="true">
+    <span>SCROLL</span>
+    <i></i>
+  </div>
+</header>
+
+<main>
+  <section class="works" id="works">
+    <div class="section-head">
+      <h2>作品</h2>
+      <p class="section-sub">Selected Works</p>
+      <nav class="filters" id="filters">
+        <button class="filter is-active" data-filter="all">全部</button>
+        <button class="filter" data-filter="ai">AI创意短剧</button>
+        <button class="filter" data-filter="brand">品牌种草</button>
+        <button class="filter" data-filter="other">其他</button>
+      </nav>
+    </div>
+    <div class="grid" id="grid"><!-- JS 渲染 --></div>
+    <p class="empty" id="empty" hidden>该分类下暂无作品</p>
+  </section>
+
+  <section class="about" id="about">
+    <div class="section-head">
+      <h2>关于</h2>
+      <p class="section-sub">About</p>
+    </div>
+    <div class="about-body">
+      <p>
+        做短视频编导与 AI 剪辑，主攻千川信息流素材。擅长把产品卖点拆成有冲突、有反转的 15–60 秒叙事，
+        并用 AI 生图 / 生视频把成本压到传统拍摄的零头。
+      </p>
+      <ul class="tags">
+        <li>脚本撰写</li>
+        <li>卖点提炼</li>
+        <li>竞品拆解</li>
+        <li>AI 视频生成</li>
+        <li>剪映成片</li>
+        <li>千川信息流</li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <p>© 2026 张青青 · AI剪辑师</p>
+  <p class="footer-mail"><a href="mailto:hello@example.com">hello@example.com</a></p>
+</footer>
+
+<!-- 播放弹层 -->
+<div class="modal" id="modal" aria-hidden="true">
+  <div class="modal-backdrop" data-close></div>
+  <div class="modal-inner" role="dialog" aria-modal="true" aria-label="作品播放">
+    <button class="modal-close" id="modalClose" aria-label="关闭">✕</button>
+    <div class="modal-video"><video id="player" controls playsinline preload="metadata"></video></div>
+    <div class="modal-meta">
+      <h3 id="modalTitle"></h3>
+      <p id="modalDesc"></p>
+      <p class="modal-info" id="modalInfo"></p>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
